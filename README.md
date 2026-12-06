@@ -27,7 +27,7 @@ Se aplican diferentes métodos para consultar, agrupar y resumir datos, automati
 - Gráficos y dashboard comercial.
 - Interpretación de resultados y conclusiones.
 
-[Consultar proyecto de la Semana 3](#)
+[Consultar proyecto de la Semana 3](https://github.com/Ruth2002Casilla/mini-proyecto-aurincy-google-sheets/tree/main/semana-3)
 
 ## 🛠️ Herramienta utilizada
 
