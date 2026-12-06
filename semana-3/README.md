@@ -80,7 +80,10 @@ El proyecto incluye una hoja de reporte que reúne los resultados del análisis 
 
 **Captura del proyecto:**
 
-[Agregar aquí la captura del reporte de Google Sheets]
+<img width="610" height="424" alt="image" src="https://github.com/user-attachments/assets/bc4573a6-8a2e-4779-a4ca-a067df1766ad" />
+
+<img width="474" height="502" alt="image" src="https://github.com/user-attachments/assets/08d1f972-a563-40b0-b3de-48e84f9b9fdd" />
+
 
 ## 💡 Aprendizajes
 
@@ -97,7 +100,7 @@ Durante este proyecto se reforzaron habilidades relacionadas con:
 
 ## 📁 Archivo del proyecto
 
-[Consultar proyecto en Google Sheets](PEGAR_AQUI_EL_ENLACE_DE_SOLO_LECTURA)
+[Consultar proyecto en Google Sheets](https://docs.google.com/spreadsheets/d/1IDWZDCuKdzJO2EMYBdmVi0EqmgtQ6s0J/edit?usp=sharing&ouid=114256823009862226645&rtpof=true&sd=true)
 
 [Descargar copia en Excel](Mini_Proyecto_Semana_3_Aurincy.xlsx)
 
