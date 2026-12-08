@@ -111,7 +111,7 @@ Durante este proyecto se reforzaron habilidades relacionadas con:
 
 ## 📁 Archivo del proyecto
 
-[Consultar dashboard interactivo en Google Sheets](https://docs.google.com/spreadsheets/d/1U6tVF2nKGBnylhpsgVXFzY10lHmGMrSqLawZcQRfPqE/edit)
+[Consultar dashboard interactivo en Google Sheets](https://docs.google.com/spreadsheets/d/1U6tVF2nKGBnylhpsgVXFzY10lHmGMrSqLawZcQRfPqE/edit?usp=sharing)
 
 ## 👩‍💻 Autora
 
